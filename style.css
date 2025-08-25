@@ -1,0 +1,20 @@
+body{
+     
+      font-size: medium;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      font-display: swap;
+        initial-letter-align: auto;
+         text-align: center;
+        font-variant-numeric: calc(1em + 2vw);
+     text-align: middle;
+     line-height: 2;
+        color: bisque;
+        background-image: url('yoni.jpg');
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-attachment: fixed;
+        background-position: center;
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+}
